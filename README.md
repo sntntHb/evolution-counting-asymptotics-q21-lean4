@@ -1,6 +1,6 @@
 # FORM-20857: Complete Resolution of Question 21 (Counting Asymptotics for Evolution Algebras over Finite Fields)
 
-[![unsolved-science PR #5023](https://img.shields.io/badge/unsolved--science-PR%20%235023-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5023)
+[![unsolved-science PR #5023](https://img.shields.io/badge/unsolved--science-PR%20%235023-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5023) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542681.svg)](https://doi.org/10.5281/zenodo.25542681)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -32,3 +32,9 @@ python verify_all.py
 ```
 
 Expected output ends with `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542681](https://doi.org/10.5281/zenodo.25542681)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542680](https://doi.org/10.5281/zenodo.25542680)
+- **Zenodo Record:** https://zenodo.org/record/25542681

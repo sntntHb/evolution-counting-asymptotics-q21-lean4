@@ -1,0 +1,28 @@
+{
+  "title": "Formal Resolution of Question 21 (arXiv:2610.22248): Asymptotic Enumeration of All Finite-Dimensional Evolution Algebras over Finite Fields",
+  "description": "<p>This work completely resolves Question 21 (<em>Counting asymptotics</em>; catalog ID FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, October 2026). Question 21 asks to determine the asymptotic number <em>E</em>ₙ(<em>K</em>) of isomorphism classes of all (not necessarily perfect) <em>n</em>-dimensional evolution algebras over a finite field <em>K</em> of cardinality <em>q</em> ≥ 2 as <em>n</em> → ∞.</p><p>We prove the exact asymptotic formula <em>E</em>ₙ(<em>K</em>) ~ <em>q</em>^(<em>n</em>²) / (<em>n</em>! (<em>q</em> − 1)^<em>n</em>) as <em>n</em> → ∞, formalized directly as an explicit rational ε-sandwich bound: for every finite field <em>K</em> of size <em>q</em> ≥ 2 and every rational ε = <em>a</em>/<em>b</em> &gt; 0, there exists <em>N</em> ∈ ℕ such that for all <em>n</em> ≥ <em>N</em>, (<em>b</em> − <em>a</em>) · <em>q</em>^(<em>n</em>²) ≤ <em>b</em> · <em>n</em>! (<em>q</em> − 1)^<em>n</em> · <em>E</em>ₙ(<em>K</em>) ≤ (<em>b</em> + <em>a</em>) · <em>q</em>^(<em>n</em>²). Remarkably, although only a fraction φ(1/<em>q</em>) = ∏(<em>k</em>≥1) (1 − <em>q</em>^(−<em>k</em>)) &lt; 1 of all <em>n</em>-dimensional evolution 𝔽_<em>q</em>-algebras are perfect (for instance φ(1/2) ≈ 0.2888), almost all remaining non-perfect evolution algebras still possess a unique natural basis up to permutation and nonzero scaling as well as a trivial automorphism group, so the leading asymptotic count matches the full monomial orbit quotient of all <em>n</em> × <em>n</em> structure matrices.</p><p>The main theorem <code>EvoAsymptotics.question21_asymptotic</code> is formalized from first principles in <code>EvolutionAsymptotics.lean</code> (4,693 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard core axioms, complemented by a stdlib-only Python verification script (<code>verify_all.py</code>) that also performs exhaustive exact enumeration over 𝔽₂ for <em>n</em> = 1, 2, 3 and numerical checks of the finite-<em>n</em> sandwich bounds. Source repository: https://github.com/sntntHb/evolution-counting-asymptotics-q21-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "asymptotic enumeration",
+    "finite fields",
+    "isomorphism classes",
+    "combinatorics",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
